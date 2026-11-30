@@ -18,7 +18,9 @@ main:
   li   $v0, 10                # ket thuc chuong trinh
   syscall
 
-
+# sum_rec: $a0 = dia chi phan tu dau, $a1 = so phan tu n
+# Tra ve: $v0 = tong n phan tu
+# Thanh ghi su dung: $ra, $s0, $a0, $a1, $v0
 sum_rec:
   beq  $a1, $zero, base_case  # neu n == 0 thi tra ve 0
 
